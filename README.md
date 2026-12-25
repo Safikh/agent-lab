@@ -1,19 +1,18 @@
 # agent-lab
 
-Self-contained, deterministic experiments, counterexamples, and verification harnesses for multi-step AI agents — zero LLM-judge handwaving.
+Self-contained experiments related to AI agents — experimenting agent reliability with runnable code and measured results.
 
-Each directory under `probes/` isolates a single verifiable claim with a runnable kernel, measured baseline comparison, and reproducible test command. Experiments that graduate with sustained external adoption spin out into standalone repositories.
+## Experiments
 
-## Probes
+| Experiment | Description |
+| --- | --- |
+| [`01-stateful-pbt`](./experiments/01-stateful-pbt) | Evaluating efficacy of property-based testing to find bugs that coding agents miss. |
 
-_No public probes published yet._
+Each experiment is a standalone project; see its README to run it.
 
-## Quickstart
+## Author
 
-```bash
-python3 -m venv .venv && .venv/bin/pip install pytest hypothesis
-.venv/bin/pytest -v probes/*/kernel/test_*.py
-```
+[Safiuddin Khaja](https://safiuddin.vercel.app)
 
 ## License
 
